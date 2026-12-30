@@ -30,6 +30,8 @@ animals/
 ├── index.html             浏览页（生成物，随仓库提交）
 ├── styles/                展示材料
 ├── SVG/                   素材收件箱（不进入版本库）
+├── LICENSE                代码与文档许可证（MIT）
+├── LICENSE-ICONS          图标素材许可证（CC0 1.0）
 └── README.md
 ```
 
@@ -308,3 +310,16 @@ bash scripts/export-png.sh 1024 cow     # 只导出某个目录
 `SVG/` 只是收件箱，`icons/` 才是唯一的源。整理完 `SVG/` 可以随时删掉，不影响仓库内容。
 
 `styles/` 下的 4 张 JPG 是展示材料，不是派生产物，正常随仓库保存。
+
+## 许可证
+
+除非文件或目录另有说明，本仓库采用双许可：
+
+| 范围 | 许可证 | 许可证全文 |
+| --- | --- | --- |
+| 代码与文档：`scripts/`、`.github/`、`.githooks/`、浏览页（`index.html` 及其生成代码）与 README 等文档 | MIT | [LICENSE](LICENSE) |
+| 图标素材：`icons/`（含 SVG 源文件与 `index.json`）及由其派生的 `dist/` 产物（含浏览页提供复制、下载的 SVG 与 sprite） | CC0 1.0 Universal | [LICENSE-ICONS](LICENSE-ICONS) |
+
+- `icons/` 与 `dist/` 的图标可自由使用、修改、再分发，包括商业用途，无需署名；是否注明来源由使用者自行决定。
+- `styles/` 下的 4 张 JPG 为参考/展示素材，来源尚待确认，**不在上述授权范围内**，如需使用请另行确认。
+- 向本仓库提交贡献，即视为同意该贡献按上述相同许可证发布。
